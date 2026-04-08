@@ -1,0 +1,2 @@
+# Rich-Earn
+Earning bot
